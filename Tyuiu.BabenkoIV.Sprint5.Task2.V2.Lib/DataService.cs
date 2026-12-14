@@ -16,7 +16,7 @@ namespace Tyuiu.BabenkoIV.Sprint5.Task2.V2.Lib
 
                 for (int j = 0; j < colCount; j++)
                 {
-                    // Логика замены: если элемент > 0, пишем "1", иначе (отрицательные и 0) пишем "0"
+                    // Логика замены
                     if (matrix[i, j] > 0)
                     {
                         currentRowElements.Add("1");
@@ -27,11 +27,11 @@ namespace Tyuiu.BabenkoIV.Sprint5.Task2.V2.Lib
                     }
                 }
 
-                // Склеиваем элементы строки через запятую (формат CSV)
-                rows.Add(string.Join(",", currentRowElements));
+                // ИЗМЕНЕНИЕ ЗДЕСЬ: Используем точку с запятой ';' вместо запятой ','
+                rows.Add(string.Join(";", currentRowElements));
             }
 
-            // Склеиваем все строки через перенос строки и возвращаем результат
+            // Склеиваем все строки через перенос строки
             return string.Join("\n", rows);
         }
     }
