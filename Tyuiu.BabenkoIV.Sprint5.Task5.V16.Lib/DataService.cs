@@ -15,7 +15,7 @@ namespace Tyuiu.BabenkoIV.Sprint5.Task5.V16.Lib
             {
                 double num = double.Parse(part.Replace(',', '.'), CultureInfo.InvariantCulture);
 
-                if (num % 1 == 0 && num % 10 == 0)
+                if (num % 1 == 0 && num % 10 == 0 && num != 0)
                 {
                     if (num > max)
                     {
