@@ -9,7 +9,7 @@ namespace Tyuiu.BabenkoIV.Sprint5.Task7.V17.Lib
             string data = File.ReadAllText(path);
 
             // Удаляем все удвоенные буквы "нн"
-            string result = data.Replace("нн", "");
+            string result = data.Replace("нн", "").Trim();
 
             // Возвращаем обработанный результат
             return result;
